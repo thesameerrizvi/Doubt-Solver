@@ -1,0 +1,142 @@
+/*== GLOBAL RESET == */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* == MAIN CONTAINER == */
+.container {
+    background: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* == HEADINGS == */
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* == FORM == */
+form {
+    margin-top: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #6a5acd;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.5);
+}
+
+/* == INPUT FILE == */
+input[type="file"] {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+/* == BUTTONS == */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #6a5acd;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #483d8b;
+}
+
+/* == ANSWER BOX == */
+.answer-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f4f6ff;
+    border-left: 5px solid #6a5acd;
+    border-radius: 8px;
+}
+
+.answer-box h3 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* == LINKS == */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #6a5acd;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #483d8b;
+}
+
+/* == HISTORY LIST == */
+.history-item {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.history-item strong {
+    color: #2c3e50;
+}
+
+/* == F== */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* == RESPONSIVE == */
+@media (max-width: 500px) {
+    .container {
+        padding: 18px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+}
